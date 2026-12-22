@@ -6,6 +6,8 @@ A shared-screen browser game for up to 14 teams. One host runs the event on a la
 
 ![BLACKOUT radar showing the gate and lab](radar.svg)
 
+**[Play BLACKOUT now ↗](https://ruknuddin07.github.io/BLACKOUT-NOVA/)**
+
 ## Play locally
 
 Download the repository as a ZIP, extract the folder and open **index.html** in a modern browser. All artwork, scripts and styles are included. No sign-in, build step or server is required.
