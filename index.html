@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101417">
+  <title>BLACKOUT · The Final Protocol | Khuzaima Ruknuddin</title>
+  <meta name="author" content="Khuzaima Ruknuddin">
+  <link rel="icon" href="bolt.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="engine.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="bolt.svg" width="36" height="42" alt="">BLACKOUT</div>
+    <span class="venue">NOVA &nbsp; / &nbsp; AITM BHATKAL</span>
+    <div class="tools">
+      <button id="setup">Teams</button>
+      <button id="scores">Standings ↗</button>
+    </div>
+  </header>
+  <main>
+    <div class="lead">
+      <div><p class="eyebrow"><span class="pulse"></span> THE FINAL PROTOCOL</p>
+        <h1>Lights out<span>.</span><br>Game on<span>.</span></h1>
+      </div>
+      <div class="art" aria-hidden="true"><img src="radar.svg" alt=""></div>
+    </div>
+    <nav aria-label="Rounds">
+      <button data-round="0"><small>01</small> Signal recall</button>
+      <button data-round="1"><small>02</small> Campus hunt</button>
+      <button data-round="2"><small>03</small> Final case</button>
+    </nav>
+    <div class="layout">
+      <section class="play">
+        <div class="line"><div><div class="tag">NOW PLAYING</div><h2 id="active"></h2></div>
+          <button id="next">Next team →</button></div>
+        <div id="stage"></div>
+        <div id="status" role="status"></div>
+      </section>
+      <aside>
+        <div class="line"><h2>Standings</h2><span class="tag">/ 100 PTS</span></div>
+        <p>Select a team to play its turn.</p>
+        <div id="teams"></div>
+      </aside>
+    </div>
+    <details><summary>How to play</summary>
+      <p>Use one shared screen. Set your teams first, then give each team a turn in each round. You can switch rounds at any time between turns. Ties share the same rank.</p>
+      <p><b>01 · Signal recall</b> Watch five pads light up. Tap five letters in the same order. Each correct position earns 4 points. One attempt per team.</p>
+      <p><b>02 · Campus hunt</b> Place volunteers at the four locations. Start the shared 90-minute clock and send teams out. A host marks each verified visit for 10 points. Tap again to correct a stamp. You can record visits after time expires.</p>
+      <p><b>03 · Final case</b> Read the three clues. Select the one suspect whose clothes, accessory and bag match. A correct accusation earns 40 points. Each team gets one accusation.</p>
+      <p>Progress saves on this device after each completed turn. A new event clears the scorecard. No account, camera or phone number is needed.</p>
+    </details>
+    <noscript>Please enable JavaScript to play BLACKOUT.</noscript>
+  </main>
+  <footer><span>BLACKOUT / NOVA</span><a href="https://github.com/Ruknuddin07">Khuzaima Ruknuddin ↗</a></footer>
+  <dialog id="settings"><form id="roster">
+    <h2>Set up teams</h2>
+    <p>One name per line, up to 14 teams. Starting over resets all scores and the hunt clock.</p>
+    <label for="names">Team names</label>
+    <textarea id="names" rows="7" maxlength="400" required></textarea>
+    <div id="warning" role="alert"></div>
+    <div class="actions"><button type="button" data-close>Cancel</button><button class="primary">Start new event</button></div>
+  </form></dialog>
+  <dialog id="board"><div class="line"><h2>Standings</h2><button data-close>Close</button></div>
+    <div id="results"></div><button id="export">Download scores ↓</button>
+  </dialog>
+</body>
+</html>

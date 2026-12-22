@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 244">
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#59615c"/></pattern>
+ <linearGradient id="s"><stop stop-color="#cbfc46" stop-opacity=".03"/><stop offset="1" stop-color="#cbfc46" stop-opacity=".48"/></linearGradient>
+</defs>
+<rect width="500" height="244" fill="url(#grid)"/>
+<g fill="none" stroke="#455349">
+<circle cx="272" cy="122" r="107"/><circle cx="272" cy="122" r="85"/><circle cx="272" cy="122" r="59"/>
+<path d="M15 122H490M272 0V244M193 43l158 158M193 201L351 43" stroke-dasharray="3 5"/>
+<circle cx="272" cy="122" r="114" stroke-width="5" stroke-dasharray="1 7"/>
+</g>
+<path fill="url(#s)" d="M272 122L272 16A106 106 0 0 1 367 75Z"/>
+<g fill="none" stroke="#ceff48">
+<path d="M272 122l95-47M348 84l39-40h71M208 174l-30 31H77"/>
+<circle cx="348" cy="84" r="12"/><circle cx="208" cy="174" r="10"/>
+<path d="M216 31a107 107 0 0 1 64-16M363 178a107 107 0 0 1-66 48" stroke-width="4"/>
+</g>
+<g fill="#ceff48"><circle cx="348" cy="84" r="4"/><circle cx="208" cy="174" r="4"/>
+<path d="M266 78h40l-29 36h25l-56 53 16-41h-22Z" stroke="#121813" stroke-width="3"/></g>
+<g fill="#ceff48" font-family="monospace" font-size="12" letter-spacing="2">
+<text x="393" y="35">LAB 03</text><text x="78" y="195">GATE 01</text></g>
+</svg>
